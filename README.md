@@ -1,8 +1,8 @@
 # 🤖 BiographyBot
 
 <div align="center">
-  <h3>🧠 AI-Powered Telegram Bot for Creating Structured Biographies</h3>
-  <p>Автоматически создает подробные биографии известных людей с использованием нейросетевых технологий</p>
+  <h3>🧠 AI-Powered Telegram Bot for Getting Structured Biographies</h3>
+  <p>Автоматически создает подробные биографии известных людей из открытых источников с использованием нейросетевых технологий</p>
 </div>
 
 ---
